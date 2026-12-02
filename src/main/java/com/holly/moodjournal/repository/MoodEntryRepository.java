@@ -8,5 +8,5 @@ import java.util.List;
 
 public interface MoodEntryRepository extends JpaRepository<MoodEntry, Long> {
 
-    List<MoodEntry> findByEntryDateBetween(LocalDate start, LocalDate end);
+    List<MoodEntry> findByEntryDateBetweenOrderByEntryDateAsc(LocalDate start, LocalDate end);
 }
